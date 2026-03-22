@@ -35,3 +35,8 @@ EOF
 
 
 <img width="1026" height="425" alt="image" src="https://github.com/user-attachments/assets/019402d3-0bfd-414d-8da6-66fd18173946" />
+
+changing the permission
+
+
+'chmod 775 full_backup.sh'

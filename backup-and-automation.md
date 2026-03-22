@@ -40,3 +40,8 @@ changing the permission
 
 
 'chmod 775 full_backup.sh'
+
+# Schedule RMAN backup on crontab
+
+<img width="555" height="482" alt="image" src="https://github.com/user-attachments/assets/b5b26017-8d2d-426f-8a9d-83cf7805180e" />
+
